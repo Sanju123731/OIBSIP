@@ -1,0 +1,135 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #020617;
+    color: white;
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(circle, #1e3a8a, #020617);
+    text-align: center;
+    overflow: hidden;
+}
+
+/* TITLE */
+.title {
+    font-size: 75px;
+    letter-spacing: 6px;
+    animation: fadeUp 1.5s ease forwards, glow 2s infinite alternate;
+}
+
+/* SUBTITLE */
+.subtitle {
+    margin-top: 10px;
+    font-size: 20px;
+    color: #93c5fd;
+    animation: fadeUp 2s ease forwards;
+}
+
+/* SECTIONS */
+.section {
+    min-height: 100vh;
+    padding: 80px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    animation: fadeUp 1.5s ease both;
+}
+
+/* ALT BACKGROUND */
+.alt {
+    background: #0f172a;
+}
+
+/* TEXT */
+.section h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    color: #38bdf8;
+}
+
+.section p {
+    max-width: 650px;
+    margin: auto;
+    line-height: 1.7;
+    font-size: 18px;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #000;
+    color: #94a3b8;
+}
+
+/* ANIMATIONS */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes glow {
+    from {
+        text-shadow: 0 0 10px #38bdf8;
+    }
+    to {
+        text-shadow: 0 0 30px #38bdf8, 0 0 60px #38bdf8;
+    }
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .title {
+        font-size: 40px;
+    }
+
+    .section h2 {
+        font-size: 24px;
+    }
+
+    .section p {
+        font-size: 16px;
+    }
+}
+/* LIST STYLE */
+.list {
+    max-width: 600px;
+    margin: auto;
+    text-align: left;
+    line-height: 1.8;
+    font-size: 18px;
+}
+
+.list li {
+    margin-bottom: 10px;
+    position: relative;
+    padding-left: 20px;
+}
+
+/* CUSTOM BULLET */
+.list li::before {
+    content: "✦";
+    position: absolute;
+    left: 0;
+    color: #38bdf8;
+}

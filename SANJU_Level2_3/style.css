@@ -1,0 +1,98 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: linear-gradient(135deg, #74ebd5, #acb6e5);
+    margin: 0;
+    padding: 20px;
+}
+
+/* Dark mode */
+.dark {
+    background: #121212;
+    color: white;
+}
+
+/* Heading */
+h1 {
+    margin-bottom: 20px;
+}
+
+/* Input + Select */
+input, select {
+    padding: 10px;
+    margin: 5px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+}
+
+/* Buttons */
+button {
+    padding: 8px 14px;
+    margin: 5px;
+    border: none;
+    border-radius: 8px;
+    background: #4CAF50;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #43a047;
+    transform: scale(1.05);
+}
+
+/* Lists */
+ul {
+    padding: 0;
+}
+
+/* Task Card */
+li {
+    list-style: none;
+    margin: 10px auto;
+    padding: 12px;
+    width: 320px;
+    border-radius: 12px;
+    background: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    transition: 0.3s;
+    cursor: grab;
+}
+
+li:hover {
+    transform: translateY(-3px);
+}
+
+/* Dark mode tasks */
+.dark li {
+    background: #1e1e1e;
+}
+
+/* Completed */
+.done {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+/* Priority Colors */
+.high {
+    border-left: 6px solid #ff4d4d;
+}
+
+.medium {
+    border-left: 6px solid #ffa500;
+}
+
+.low {
+    border-left: 6px solid #4CAF50;
+}
+
+/* Search box */
+#search {
+    width: 220px;
+}
